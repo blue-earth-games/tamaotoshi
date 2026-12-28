@@ -1,0 +1,18 @@
+{
+  "name": "たまおとし防衛 / Bounce Keep",
+  "short_name": "たまおとし防衛",
+  "description": "玉をはね返して、おりてくるブロックから城をまもるブロック崩し防衛ゲーム。A brick-breaking castle defense game with roguelite upgrades.",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1c0a26",
+  "theme_color": "#1c0a26",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
